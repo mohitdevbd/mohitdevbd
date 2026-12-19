@@ -1,6 +1,9 @@
-# Hi, I'm Mohit 👋
+![Shikander Sarker Mohit — Web Developer. React, TypeScript, dashboards and email automation.](./assets/mohit.svg)
 
-**Web developer · Business automation**
+<p align="center">
+  <a href="https://github.com/mohitdevbd"><img alt="Follow @mohitdevbd on GitHub" src="https://img.shields.io/badge/Follow_%40mohitdevbd-111B30?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="https://github.com/mohitdevbd?tab=repositories"><img alt="Explore my GitHub projects" src="https://img.shields.io/badge/Explore_projects-0F766E?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+</p>
 
 I build web apps for teams that work with letters of credit (LCs). My tools turn Excel registers into sales reports and help teams draft correction emails for several LCs at once.
 
