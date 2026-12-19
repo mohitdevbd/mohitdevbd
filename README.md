@@ -1,6 +1,7 @@
 ![Shikander Sarker Mohit — Web Developer. React, TypeScript, dashboards and email automation.](./assets/mohit.svg)
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/mohitbd"><img alt="Connect with Mohit on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
   <a href="https://github.com/mohitdevbd"><img alt="Follow @mohitdevbd on GitHub" src="https://img.shields.io/badge/Follow_%40mohitdevbd-111B30?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
   <a href="https://github.com/mohitdevbd?tab=repositories"><img alt="Explore my GitHub projects" src="https://img.shields.io/badge/Explore_projects-0F766E?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
