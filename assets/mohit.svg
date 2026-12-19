@@ -1,0 +1,60 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 285" width="1100" height="285" role="img" aria-labelledby="title desc">
+<title id="title">Shikander Sarker Mohit — Web Developer</title>
+<desc id="desc">React, TypeScript, reporting dashboards and email automation.</desc>
+<defs>
+<clipPath id="window"><rect x="98" y="177" width="531" height="51"/></clipPath>
+ <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091529"/><stop offset="1" stop-color="#112e4b"/></linearGradient>
+ <linearGradient id="rim" x2=".95" y2=".35"><stop stop-color="#70fce0"/><stop offset="1" stop-color="#579cff"/></linearGradient>
+ <linearGradient id="glass" x2=".9" y2=".6"><stop stop-color="#155675"/><stop offset="1" stop-color="#122445"/></linearGradient>
+ <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#8bc9ff" opacity=".26"/></pattern>
+ <path id="tile" d="M-125 0 Q-139 -7 -125 -14 L-13 -68 Q0 -74 13 -68 L125 -14 Q139 -7 125 0 L13 55 Q0 61 -13 55Z"/>
+</defs>
+<style>
+ .type {font: 23px 'Courier New',monospace;fill:#89f5e1}
+ .line{opacity:0;animation:show 15s linear infinite}
+ @keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+ .caret{animation:blink .85s steps(1) infinite}
+ @keyframes blink{50%{opacity:0}}
+ .row0{animation-delay:0s}
+ .row0 .slide{animation:type0 5s steps(35,end) infinite}
+ @keyframes type0{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(490px)}}
+ .row1{animation-delay:5s}
+ .row1 .slide{animation:type1 5s steps(36,end) infinite}
+ @keyframes type1{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(504px)}}
+ .row2{animation-delay:10s}
+ .row2 .slide{animation:type2 5s steps(34,end) infinite}
+ @keyframes type2{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(476px)}}
+ @media(prefers-reduced-motion:reduce){.line,.caret,.slide{animation:none!important}.row0{opacity:1}.row0 .slide{transform:translateX(490px)}}
+</style>
+<rect width="1100" height="285" rx="22" fill="url(#bg)"/>
+<rect x="661" width="420" height="285" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <path stroke="#5eead4" stroke-width="4" d="M55 55h38"/>
+ <text x="109" y="61" font-weight="bold" font-size="17" letter-spacing="3.4" fill="#83eddd">WEB DEVELOPER</text>
+ <text x="52" y="137" font-weight="700" font-size="53" letter-spacing="-1.6" fill="#f6faff">Shikander Sarker <tspan fill="#5eead4">Mohit</tspan></text>
+</g>
+<rect x="54" y="173" width="592" height="60" rx="11" fill="#071426" stroke="#284963"/>
+<path d="M75 196l9 8-9 8" stroke="#64aaff" stroke-width="3" fill="none"/>
+<g clip-path="url(#window)">
+<g class="line row0" transform="translate(101 211)">
+ <text class="type" textLength="490" lengthAdjust="spacingAndGlyphs">I build React apps with TypeScript.</text>
+ <g class="slide"><rect y="-27" width="496" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+</g>
+<g class="line row1" transform="translate(101 211)">
+ <text class="type" textLength="504" lengthAdjust="spacingAndGlyphs">I turn spreadsheets into dashboards.</text>
+ <g class="slide"><rect y="-27" width="510" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+</g>
+<g class="line row2" transform="translate(101 211)">
+ <text class="type" textLength="476" lengthAdjust="spacingAndGlyphs">I automate repetitive email tasks.</text>
+ <g class="slide"><rect y="-27" width="482" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+</g>
+</g>
+<g transform="translate(873 112)" stroke-linejoin="round">
+ <g stroke="#509bf8" fill="none" opacity=".64" stroke-width="2"><path d="M-95 58h-41l-29 29h-29M94 53h48l24 -24h33M75 -36h45l29 -29h44"/><circle cx="-197" cy="87" r="4"/><circle cx="202" cy="29" r="4"/><circle cx="196" cy="-65" r="4"/></g>
+ <g transform="translate(0 75)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#326cbb"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
+<g transform="translate(0 40)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#3ca6bc"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
+<g transform="translate(0 5)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#56dad8"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
+ <path d="M-33 -25l-30 18 30 18M33 -25l30 18-30 18M14 -39l-28 64" fill="none" stroke="#a6fff1" stroke-width="8" stroke-linecap="round"/>
+ <circle cx="-143" cy="-54" r="5" fill="#5eead4"/><circle cx="132" cy="94" r="4" fill="#77aaff"/>
+</g>
+</svg>
