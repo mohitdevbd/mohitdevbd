@@ -6,13 +6,56 @@
   <a href="https://github.com/mohitdevbd?tab=repositories"><img alt="Explore my GitHub projects" src="https://img.shields.io/badge/Explore_projects-0F766E?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-I build web apps for teams that work with letters of credit (LCs). My tools turn Excel registers into sales reports and help teams draft correction emails for several LCs at once.
+I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh. I build WordPress sites and web apps for teams worldwide. My work in textile exports also shapes the tools I build for checking trade documents, drafting emails and reporting sales.
 
 ### 🧰 Tools I work with
 
 ![React](https://img.shields.io/badge/React-202D44?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-2563AA?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![Vite](https://img.shields.io/badge/Vite-6543BC?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-086B86?style=flat-square&logo=tailwindcss&logoColor=white) ![SheetJS](https://img.shields.io/badge/SheetJS-166534?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-B5365B?style=flat-square&logo=chartdotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-BF4127?style=flat-square&logo=git&logoColor=white)
 
-### 🚀 Featured projects
+### 🌐 Live projects
+
+| Website | What I built |
+| :--- | :--- |
+| **[Alokito Doinik ↗](https://alokitodoinik.com/)** | A mobile-friendly Bangla news portal that brings articles, video and the e-paper together in WordPress. |
+| **[An-Nur Sales Studio ↗](https://an-nur-sales-studio.dancinghedge64.chatgpt.site/)** | A Bangla workspace that turns a fabric business’s 30-day Facebook marketing plan into daily tasks, lessons and content ideas. |
+
+### 🗂️ More portfolio work
+
+<details>
+<summary><strong>Trade documents &amp; automation</strong> · 4 projects</summary>
+
+| Project | Workflow | Built with |
+| :--- | :--- | :--- |
+| **LC & PI Document Validator** | Compares a letter of credit with a proforma invoice and flags differences for review. | React, TypeScript, Gemini API |
+| **Mayra PI-LC Bot** | Reads trade PDFs offline, matches them to a register and prepares a combined PDF and Outlook draft. | Python, Tesseract OCR, PySide6 |
+| **Mayra ERP Autofill** | Reuses saved form values in Chrome while updating dates and sequence numbers. | JavaScript, Manifest V3, Apps Script |
+| **LC Amendment Request Generator** | Turns corrections into buyer emails or chat messages for one or several letters of credit. | React, TypeScript, Tailwind CSS |
+
+</details>
+
+<details>
+<summary><strong>Business apps &amp; marketplaces</strong> · 3 projects</summary>
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **AdBox Social Hub** | Links social conversations to customer orders in a shared inbox and schedules posts across channels. | Node.js, React, Meta Graph API |
+| **Rent Manager Pro** · Beta | Tracks tenants, utility bills and partial rent payments across properties. | React, Express, PostgreSQL |
+| **SpaceShare BD** · Beta | Helps renters compare storage spaces in Bangladesh by area, type and price before requesting a booking. | React, PostgreSQL, OpenAPI |
+
+</details>
+
+<details>
+<summary><strong>Community &amp; mobile prototypes</strong> · 3 projects</summary>
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| **Rotaract Connect** | Manages club membership approvals, event registration and QR check-in. | React, TypeScript, SQLite |
+| **ShishuCare (শিশুকেয়ার)** | Organizes first-year reminders, local food ideas and milestones in a bilingual interface. | React, TypeScript, Tailwind CSS |
+| **Report Bujhi (রিপোর্ট বুঝি)** | Turns a photo of a medical report into a plain Bangla explanation with audio playback. | Kotlin, Jetpack Compose, Gemini AI |
+
+</details>
+
+### 🚀 Public GitHub projects
 
 | Project | What you can do | Built with |
 | :--- | :--- | :--- |
