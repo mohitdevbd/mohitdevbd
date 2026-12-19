@@ -1,4 +1,4 @@
-![Shikander Sarker Mohit — Web Developer. React, TypeScript, dashboards and email automation.](./assets/mohit.svg)
+![Mohit — Freelance Web Developer and Digital Marketer in Dhaka, Bangladesh. WordPress, SaaS, export automation and digital campaigns.](./assets/mohit.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohitbd"><img alt="Connect with Mohit on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
@@ -8,9 +8,16 @@
 
 I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh. I build WordPress sites and web apps for teams worldwide. My work in textile exports also shapes the tools I build for checking trade documents, drafting emails and reporting sales.
 
-### 🧰 Tools I work with
+### 🧰 Tech stack
 
-![React](https://img.shields.io/badge/React-202D44?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-2563AA?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![Vite](https://img.shields.io/badge/Vite-6543BC?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-086B86?style=flat-square&logo=tailwindcss&logoColor=white) ![SheetJS](https://img.shields.io/badge/SheetJS-166534?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-B5365B?style=flat-square&logo=chartdotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-BF4127?style=flat-square&logo=git&logoColor=white)
+| Area | Tools I use |
+| :--- | :--- |
+| **Web & SaaS** | ![React](https://img.shields.io/badge/React-191D18?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-191D18?style=flat-square&logo=typescript&logoColor=60A5FA) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-191D18?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Node.js](https://img.shields.io/badge/Node.js-191D18?style=flat-square&logo=nodedotjs&logoColor=94D86B) |
+| **CMS & stores** | ![WordPress](https://img.shields.io/badge/WordPress-191D18?style=flat-square&logo=wordpress&logoColor=75C8F0) ![Elementor](https://img.shields.io/badge/Elementor-191D18?style=flat-square&logo=elementor&logoColor=FF87B5) ![WooCommerce](https://img.shields.io/badge/WooCommerce-191D18?style=flat-square&logo=woocommerce&logoColor=C4A0FF) |
+| **Data & automation** | ![Python](https://img.shields.io/badge/Python-191D18?style=flat-square&logo=python&logoColor=FFDE68) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-191D18?style=flat-square&logo=postgresql&logoColor=91C6FF) ![SQLite](https://img.shields.io/badge/SQLite-191D18?style=flat-square&logo=sqlite&logoColor=65D8F5) ![Apps Script](https://img.shields.io/badge/Apps_Script-191D18?style=flat-square&logo=googleappsscript&logoColor=A4CEFF) |
+| **AI & documents** | ![Gemini API](https://img.shields.io/badge/Gemini_API-191D18?style=flat-square&logo=googlegemini&logoColor=A6A7FF) ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-191D18?style=flat-square) ![SheetJS](https://img.shields.io/badge/SheetJS-191D18?style=flat-square) |
+| **Android** | ![Kotlin](https://img.shields.io/badge/Kotlin-191D18?style=flat-square&logo=kotlin&logoColor=C492FF) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-191D18?style=flat-square&logo=jetpackcompose&logoColor=78DDAD) |
+| **Digital marketing** | ![Meta Ads](https://img.shields.io/badge/Meta_Ads-191D18?style=flat-square&logo=meta&logoColor=6AAFFF) ![Google Ads](https://img.shields.io/badge/Google_Ads-191D18?style=flat-square&logo=googleads&logoColor=FFD259) ![GA4](https://img.shields.io/badge/GA4-191D18?style=flat-square&logo=googleanalytics&logoColor=FFAB49) ![Search Console](https://img.shields.io/badge/Search_Console-191D18?style=flat-square&logo=googlesearchconsole&logoColor=94DA87) |
 
 ### 🌐 Live projects
 
