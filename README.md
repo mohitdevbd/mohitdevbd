@@ -1,4 +1,4 @@
-![Mohit — Freelance Web Developer and Digital Marketer in Dhaka, Bangladesh. WordPress, SaaS, export automation and digital campaigns.](./assets/mohit.svg?v=2)
+![Mohit — Freelance Web Developer and Digital Marketer in Dhaka, Bangladesh. WordPress, SaaS, export automation and digital campaigns.](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/5d3b3b29bdd1d1e880432466a3a02b250958e164/assets/mohit.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohitbd"><img alt="Connect with Mohit on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
