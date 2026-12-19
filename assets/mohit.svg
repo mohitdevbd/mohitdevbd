@@ -1,60 +1,100 @@
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 285" width="1100" height="285" role="img" aria-labelledby="title desc">
-<title id="title">Shikander Sarker Mohit — Web Developer</title>
-<desc id="desc">React, TypeScript, reporting dashboards and email automation.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-labelledby="title desc">
+<title id="title">Mohit — Freelance web developer and digital marketer</title>
+<desc id="desc">Based in Dhaka, Bangladesh. WordPress, SaaS development, export automation and digital marketing.</desc>
 <defs>
-<clipPath id="window"><rect x="98" y="177" width="531" height="51"/></clipPath>
- <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#091529"/><stop offset="1" stop-color="#112e4b"/></linearGradient>
- <linearGradient id="rim" x2=".95" y2=".35"><stop stop-color="#70fce0"/><stop offset="1" stop-color="#579cff"/></linearGradient>
- <linearGradient id="glass" x2=".9" y2=".6"><stop stop-color="#155675"/><stop offset="1" stop-color="#122445"/></linearGradient>
- <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#8bc9ff" opacity=".26"/></pattern>
- <path id="tile" d="M-125 0 Q-139 -7 -125 -14 L-13 -68 Q0 -74 13 -68 L125 -14 Q139 -7 125 0 L13 55 Q0 61 -13 55Z"/>
+ <radialGradient id="halo"><stop stop-color="#aef835" stop-opacity=".19"/><stop offset="1" stop-color="#baff37" stop-opacity="0"/></radialGradient>
+ <linearGradient id="wire" x1="0" x2="1" y1=".1" y2=".8"><stop stop-color="#e9ffa3"/><stop offset=".45" stop-color="#bbff37"/><stop offset="1" stop-color="#558706"/></linearGradient>
+ <clipPath id="crop"><rect width="1200" height="336" rx="20"/></clipPath>
+ <clipPath id="terminal"><rect x="81" y="245" width="640" height="50"/></clipPath>
 </defs>
 <style>
- .type {font: 23px 'Courier New',monospace;fill:#89f5e1}
+ .label{font:700 17px 'Courier New',monospace;letter-spacing:1.7px}
+ .type{font:25px 'Courier New',monospace;fill:#c1ff42}
  .line{opacity:0;animation:show 15s linear infinite}
  @keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
- .caret{animation:blink .85s steps(1) infinite}
+ .caret{animation:blink .9s steps(1) infinite}
  @keyframes blink{50%{opacity:0}}
- .row0{animation-delay:0s}
- .row0 .slide{animation:type0 5s steps(35,end) infinite}
- @keyframes type0{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(490px)}}
- .row1{animation-delay:5s}
- .row1 .slide{animation:type1 5s steps(36,end) infinite}
- @keyframes type1{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(504px)}}
- .row2{animation-delay:10s}
- .row2 .slide{animation:type2 5s steps(34,end) infinite}
- @keyframes type2{0%,4%,97%,100%{transform:translateX(0)}54%,82%{transform:translateX(476px)}}
- @media(prefers-reduced-motion:reduce){.line,.caret,.slide{animation:none!important}.row0{opacity:1}.row0 .slide{transform:translateX(490px)}}
+ .r0{animation-delay:0s}
+ .r0 .slide{animation:type0 5s steps(38,end) infinite}
+ @keyframes type0{0%,3%,98%,100%{transform:translateX(0)}49%,84%{transform:translateX(570px)}}
+ .r1{animation-delay:5s}
+ .r1 .slide{animation:type1 5s steps(34,end) infinite}
+ @keyframes type1{0%,3%,98%,100%{transform:translateX(0)}49%,84%{transform:translateX(510px)}}
+ .r2{animation-delay:10s}
+ .r2 .slide{animation:type2 5s steps(36,end) infinite}
+ @keyframes type2{0%,3%,98%,100%{transform:translateX(0)}49%,84%{transform:translateX(540px)}}
+ @media(prefers-reduced-motion:reduce){.line,.caret,.slide{animation:none!important}.r0{opacity:1}.r0 .slide{transform:translateX(570px)}}
 </style>
-<rect width="1100" height="285" rx="22" fill="url(#bg)"/>
-<rect x="661" width="420" height="285" fill="url(#dots)"/>
-<g font-family="Arial,Helvetica,sans-serif">
- <path stroke="#5eead4" stroke-width="4" d="M55 55h38"/>
- <text x="109" y="61" font-weight="bold" font-size="17" letter-spacing="3.4" fill="#83eddd">WEB DEVELOPER</text>
- <text x="52" y="137" font-weight="700" font-size="53" letter-spacing="-1.6" fill="#f6faff">Shikander Sarker <tspan fill="#5eead4">Mohit</tspan></text>
+<g clip-path="url(#crop)">
+<rect width="1200" height="336" fill="#0c0d0c"/>
+<circle cx="961" cy="169" r="322" fill="url(#halo)"/>
+<g transform="translate(960 168) rotate(-28)" fill="none">
+ <circle r="189" stroke="#e0ffab" stroke-opacity=".26" stroke-dasharray="3 6"/>
+ <ellipse rx="257" ry="90" stroke="#bfff40" stroke-opacity=".36"/>
+ <circle cx="-257" r="5" fill="#beff36"/><circle cx="189" r="4" fill="#beff36"/>
+ <ellipse transform="rotate(0.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.97"/>
+ <ellipse transform="rotate(8.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.97"/>
+ <ellipse transform="rotate(17.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.96"/>
+ <ellipse transform="rotate(25.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.94"/>
+ <ellipse transform="rotate(34.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.92"/>
+ <ellipse transform="rotate(42.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.90"/>
+ <ellipse transform="rotate(51.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.87"/>
+ <ellipse transform="rotate(60.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.84"/>
+ <ellipse transform="rotate(68.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.80"/>
+ <ellipse transform="rotate(77.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.77"/>
+ <ellipse transform="rotate(85.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.73"/>
+ <ellipse transform="rotate(94.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.69"/>
+ <ellipse transform="rotate(102.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.65"/>
+ <ellipse transform="rotate(111.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.61"/>
+ <ellipse transform="rotate(120.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.58"/>
+ <ellipse transform="rotate(128.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.55"/>
+ <ellipse transform="rotate(137.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.52"/>
+ <ellipse transform="rotate(145.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.49"/>
+ <ellipse transform="rotate(154.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.47"/>
+ <ellipse transform="rotate(162.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.46"/>
+ <ellipse transform="rotate(171.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.45"/>
+ <ellipse transform="rotate(180.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.45"/>
+ <ellipse transform="rotate(188.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.45"/>
+ <ellipse transform="rotate(197.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.46"/>
+ <ellipse transform="rotate(205.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.48"/>
+ <ellipse transform="rotate(214.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.50"/>
+ <ellipse transform="rotate(222.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.52"/>
+ <ellipse transform="rotate(231.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.55"/>
+ <ellipse transform="rotate(240.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.58"/>
+ <ellipse transform="rotate(248.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.62"/>
+ <ellipse transform="rotate(257.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.66"/>
+ <ellipse transform="rotate(265.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.69"/>
+ <ellipse transform="rotate(274.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.73"/>
+ <ellipse transform="rotate(282.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.77"/>
+ <ellipse transform="rotate(291.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.81"/>
+ <ellipse transform="rotate(300.00) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.84"/>
+ <ellipse transform="rotate(308.57) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.88"/>
+ <ellipse transform="rotate(317.14) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.90"/>
+ <ellipse transform="rotate(325.71) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.93"/>
+ <ellipse transform="rotate(334.29) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.95"/>
+ <ellipse transform="rotate(342.86) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.96"/>
+ <ellipse transform="rotate(351.43) translate(79 0) rotate(35)" rx="72" ry="40" stroke="url(#wire)" stroke-width="1.6" opacity="0.97"/>
 </g>
-<rect x="54" y="173" width="592" height="60" rx="11" fill="#071426" stroke="#284963"/>
-<path d="M75 196l9 8-9 8" stroke="#64aaff" stroke-width="3" fill="none"/>
-<g clip-path="url(#window)">
-<g class="line row0" transform="translate(101 211)">
- <text class="type" textLength="490" lengthAdjust="spacingAndGlyphs">I build React apps with TypeScript.</text>
- <g class="slide"><rect y="-27" width="496" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+<g fill="#c1ff42"><path d="M55 67l13-30h11L66 67zm16 0 13-30h11L82 67zm16 0 7-16 7 16z"/></g>
+<text x="118" y="59" class="label" fill="#bdfb47">DHAKA, BANGLADESH</text>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fafafa">
+ <text x="49" y="165" font-weight="900" font-size="110" letter-spacing="-6">MOHIT<tspan fill="#bbff39">.</tspan></text>
+ <text x="55" y="215" font-weight="bold" font-size="31" letter-spacing="-.7">Freelance Web Developer &amp; Digital Marketer</text>
 </g>
-<g class="line row1" transform="translate(101 211)">
- <text class="type" textLength="504" lengthAdjust="spacingAndGlyphs">I turn spreadsheets into dashboards.</text>
- <g class="slide"><rect y="-27" width="510" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+<path d="M56 259l12 10-12 10" stroke="#bdff3d" stroke-width="3" fill="none"/>
+<g clip-path="url(#terminal)">
+<g class="line r0" transform="translate(85 277)">
+ <text class="type" textLength="570" lengthAdjust="spacingAndGlyphs">I build WordPress sites and SaaS apps.</text>
+ <g class="slide"><rect y="-27" width="578" height="39" fill="#0c0d0c"/><path class="caret" d="M2 -21V5" stroke="#c1ff42" stroke-width="3"/></g>
 </g>
-<g class="line row2" transform="translate(101 211)">
- <text class="type" textLength="476" lengthAdjust="spacingAndGlyphs">I automate repetitive email tasks.</text>
- <g class="slide"><rect y="-27" width="482" height="40" fill="#071426"/><path class="caret" d="M2 -21V5" stroke="#5eead4" stroke-width="3"/></g>
+<g class="line r1" transform="translate(85 277)">
+ <text class="type" textLength="510" lengthAdjust="spacingAndGlyphs">I automate export document checks.</text>
+ <g class="slide"><rect y="-27" width="518" height="39" fill="#0c0d0c"/><path class="caret" d="M2 -21V5" stroke="#c1ff42" stroke-width="3"/></g>
+</g>
+<g class="line r2" transform="translate(85 277)">
+ <text class="type" textLength="540" lengthAdjust="spacingAndGlyphs">I run and measure digital campaigns.</text>
+ <g class="slide"><rect y="-27" width="548" height="39" fill="#0c0d0c"/><path class="caret" d="M2 -21V5" stroke="#c1ff42" stroke-width="3"/></g>
 </g>
 </g>
-<g transform="translate(873 112)" stroke-linejoin="round">
- <g stroke="#509bf8" fill="none" opacity=".64" stroke-width="2"><path d="M-95 58h-41l-29 29h-29M94 53h48l24 -24h33M75 -36h45l29 -29h44"/><circle cx="-197" cy="87" r="4"/><circle cx="202" cy="29" r="4"/><circle cx="196" cy="-65" r="4"/></g>
- <g transform="translate(0 75)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#326cbb"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
-<g transform="translate(0 40)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#3ca6bc"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
-<g transform="translate(0 5)"><use xlink:href="#tile" y="10" fill="#071629" stroke="#56dad8"/><use xlink:href="#tile" fill="url(#glass)" stroke="url(#rim)" stroke-width="2.4"/></g>
- <path d="M-33 -25l-30 18 30 18M33 -25l30 18-30 18M14 -39l-28 64" fill="none" stroke="#a6fff1" stroke-width="8" stroke-linecap="round"/>
- <circle cx="-143" cy="-54" r="5" fill="#5eead4"/><circle cx="132" cy="94" r="4" fill="#77aaff"/>
 </g>
 </svg>
