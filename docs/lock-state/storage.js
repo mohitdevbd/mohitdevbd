@@ -1,0 +1,1 @@
+export const Storage={async isLocked(){return localStorage.getItem('preview-locked')!=='false'},async setLocked(value){localStorage.setItem('preview-locked',String(value))}}

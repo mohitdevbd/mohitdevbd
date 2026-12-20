@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-labelledby="title desc">
-<title id="title">Mohit — Freelance web developer and digital marketer</title>
+<title id="title">Mohit — Full-Stack Web Developer | SaaS &amp; Business Automation Specialist</title>
 <desc id="desc">Based in Dhaka, Bangladesh. WordPress, SaaS development, export automation and digital marketing.</desc>
 <defs>
  <radialGradient id="halo"><stop stop-color="#aef835" stop-opacity=".19"/><stop offset="1" stop-color="#baff37" stop-opacity="0"/></radialGradient>
@@ -79,7 +79,7 @@
 <text x="118" y="59" class="label" fill="#bdfb47">DHAKA, BANGLADESH</text>
 <g font-family="Arial,Helvetica,sans-serif" fill="#fafafa">
  <text x="49" y="165" font-weight="900" font-size="110" letter-spacing="-6">MOHIT<tspan fill="#bbff39">.</tspan></text>
- <text x="55" y="215" font-weight="bold" font-size="31" letter-spacing="-.7">Freelance Web Developer &amp; Digital Marketer</text>
+ <text x="55" y="215" font-weight="bold" font-size="24" textLength="735" lengthAdjust="spacingAndGlyphs" letter-spacing="-.35">Full-Stack Web Developer | SaaS &amp; Business Automation Specialist</text>
 </g>
 <path d="M56 259l12 10-12 10" stroke="#bdff3d" stroke-width="3" fill="none"/>
 <g clip-path="url(#terminal)">
