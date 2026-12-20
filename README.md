@@ -37,14 +37,14 @@ I build SaaS applications and automation tools for teams that manage orders, pay
 | [![LC workbook preview](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/lc-statement-dashboard.jpg)](https://mohitdevbd.github.io/mohitdevbd/lc-statement-dashboard/) | [![Sales analytics preview](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/sales-dashboard.jpg)](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/) |
 | [Check 36 LC entries ↗](https://mohitdevbd.github.io/mohitdevbd/lc-statement-dashboard/) | [Explore the sales report ↗](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/case/) |
 
-| Area | Source code |
+| Area | Project links |
 | :--- | :--- |
 | **Trade documents** | [LCMailer](https://github.com/mohitdevbd/lc-mailer) · [LC Statement Dashboard](https://github.com/mohitdevbd/lc-statement-dashboard) · [Document Summary](https://github.com/mohitdevbd/document-summary) |
 | **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard) |
 | **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager) · [Residence Manager](https://github.com/mohitdevbd/residence-manager) |
-| **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect) · [Family Fund](https://github.com/mohitdevbd/family-fund) · [Savings Club](https://github.com/mohitdevbd/savings-club) |
+| **Community & savings** | [Club Connect](https://mohitdevbd.github.io/mohitdevbd/club-connect/case/) · [Family Fund](https://github.com/mohitdevbd/family-fund) · [Savings Club](https://github.com/mohitdevbd/savings-club) |
 | **Websites** | [Digital Marketing Portfolio](https://github.com/mohitdevbd/digital-marketing-portfolio) · [Roofing Services](https://github.com/mohitdevbd/roofing-services) · [Roofing Before & After](https://github.com/mohitdevbd/roofing-showcase) |
-| **Mobile & browser prototypes** | [Nutrition Planner](https://github.com/mohitdevbd/nutrition-planner) · [Report Bujhi](https://github.com/mohitdevbd/report-bujhi) · [Chrome Lock State](https://github.com/mohitdevbd/lock-state) |
+| **Mobile & browser prototypes** | [Nutrition Planner](https://github.com/mohitdevbd/nutrition-planner) · [Report Bujhi](https://mohitdevbd.github.io/mohitdevbd/report-bujhi/case/) · [Chrome Lock State](https://github.com/mohitdevbd/lock-state) |
 | **Developer tools** | [React Starter](https://github.com/mohitdevbd/react-vite-starter) |
 
 ### 🗂️ More portfolio work
