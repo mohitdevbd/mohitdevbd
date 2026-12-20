@@ -26,6 +26,17 @@ I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh.
 | **[Alokito Doinik ↗](https://alokitodoinik.com/)** | A mobile-friendly Bangla news portal that brings articles, video and the e-paper together in WordPress. |
 | **[An-Nur Sales Studio ↗](https://an-nur-sales-studio.dancinghedge64.chatgpt.site/)** | A Bangla workspace that turns a fabric business’s 30-day Facebook marketing plan into daily tasks, lessons and content ideas. |
 
+### 🚀 Portfolio demos
+
+Browse 10 projects with fictional data. Each repository includes setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
+
+| Area | Source code |
+| :--- | :--- |
+| **Trade documents** | [LCMailer](https://github.com/mohitdevbd/lc-correction-generator-demo) · [LC Statement Dashboard](https://github.com/mohitdevbd/lc-report-demo) · [Document Summary](https://github.com/mohitdevbd/document-summary-demo) |
+| **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate-bd-demo) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard-demo) |
+| **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager-hub-demo) · [Demo Residences](https://github.com/mohitdevbd/demo-residences-demo) |
+| **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect-demo) · [Family Fund](https://github.com/mohitdevbd/family-fund-hub-demo) · [Savings Club](https://github.com/mohitdevbd/yoyo-bank-demo) |
+
 ### 🗂️ More portfolio work
 
 <details>
@@ -61,13 +72,6 @@ I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh.
 | **Report Bujhi (রিপোর্ট বুঝি)** | Turns a photo of a medical report into a plain Bangla explanation with audio playback. | Kotlin, Jetpack Compose, Gemini AI |
 
 </details>
-
-### 🚀 Public GitHub projects
-
-| Project | What you can do | Built with |
-| :--- | :--- | :--- |
-| **[LCMailer](https://github.com/mohitdevbd/lc-correction-generator)** | Draft correction emails, reuse templates and review changes for each LC. | React, TypeScript, Tailwind CSS |
-| **[LC Statement Generator Pro](https://github.com/mohitdevbd/lc-report)** | Filter sales by date, compare monthly totals and export to Excel or PDF. [Try the example](https://github.com/mohitdevbd/lc-report#try-a-two-row-register). | JavaScript, SheetJS, Chart.js |
 
 ### 📊 GitHub activity
 
