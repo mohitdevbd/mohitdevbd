@@ -32,10 +32,10 @@ Explore 10 projects with sample data and setup instructions. Start with the **LC
 
 | Area | Source code |
 | :--- | :--- |
-| **Trade documents** | [LCMailer](https://github.com/mohitdevbd/lc-correction-generator-demo) · [LC Statement Dashboard](https://github.com/mohitdevbd/lc-report-demo) · [Document Summary](https://github.com/mohitdevbd/document-summary-demo) |
-| **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate-bd-demo) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard-demo) |
-| **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager-hub-demo) · [Residence Manager](https://github.com/mohitdevbd/demo-residences-demo) |
-| **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect-demo) · [Family Fund](https://github.com/mohitdevbd/family-fund-hub-demo) · [Savings Club](https://github.com/mohitdevbd/yoyo-bank-demo) |
+| **Trade documents** | [LCMailer](https://github.com/mohitdevbd/lc-mailer) · [LC Statement Dashboard](https://github.com/mohitdevbd/lc-statement-dashboard) · [Document Summary](https://github.com/mohitdevbd/document-summary) |
+| **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard) |
+| **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager) · [Residence Manager](https://github.com/mohitdevbd/residence-manager) |
+| **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect) · [Family Fund](https://github.com/mohitdevbd/family-fund) · [Savings Club](https://github.com/mohitdevbd/savings-club) |
 
 ### 🗂️ More portfolio work
 
