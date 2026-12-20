@@ -26,15 +26,15 @@ I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh.
 | **[Alokito Doinik ↗](https://alokitodoinik.com/)** | A mobile-friendly Bangla news portal that brings articles, video and the e-paper together in WordPress. |
 | **[An-Nur Sales Studio ↗](https://an-nur-sales-studio.dancinghedge64.chatgpt.site/)** | A Bangla workspace that turns a fabric business’s 30-day Facebook marketing plan into daily tasks, lessons and content ideas. |
 
-### 🚀 Portfolio demos
+### 🚀 Project gallery
 
-Browse 10 projects with fictional data. Each repository includes setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
+Explore 10 projects with sample data and setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
 
 | Area | Source code |
 | :--- | :--- |
 | **Trade documents** | [LCMailer](https://github.com/mohitdevbd/lc-correction-generator-demo) · [LC Statement Dashboard](https://github.com/mohitdevbd/lc-report-demo) · [Document Summary](https://github.com/mohitdevbd/document-summary-demo) |
 | **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate-bd-demo) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard-demo) |
-| **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager-hub-demo) · [Demo Residences](https://github.com/mohitdevbd/demo-residences-demo) |
+| **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager-hub-demo) · [Residence Manager](https://github.com/mohitdevbd/demo-residences-demo) |
 | **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect-demo) · [Family Fund](https://github.com/mohitdevbd/family-fund-hub-demo) · [Savings Club](https://github.com/mohitdevbd/yoyo-bank-demo) |
 
 ### 🗂️ More portfolio work
