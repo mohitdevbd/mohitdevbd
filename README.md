@@ -1,4 +1,4 @@
-![Mohit — Freelance Web Developer and Digital Marketer in Dhaka, Bangladesh. WordPress, SaaS, export automation and digital campaigns.](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/5d3b3b29bdd1d1e880432466a3a02b250958e164/assets/mohit.svg)
+![Mohit — Full-Stack Web Developer | SaaS & Business Automation Specialist](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/assets/mohit.svg)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohitbd"><img alt="Connect with Mohit on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
@@ -6,7 +6,9 @@
   <a href="https://github.com/mohitdevbd?tab=repositories"><img alt="Explore my GitHub projects" src="https://img.shields.io/badge/Explore_projects-0F766E?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
 </p>
 
-I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh. I build WordPress sites and web apps for teams worldwide. My work in textile exports also shapes the tools I build for checking trade documents, drafting emails and reporting sales.
+I build SaaS applications and automation tools for teams that manage orders, payments and trade documents. Based in Dhaka, I draw on my textile export experience to design software around the way people work.
+
+[**Browse 17 interactive projects and case studies ↗**](https://mohitdevbd.github.io/mohitdevbd/)
 
 ### 🧰 Tech stack
 
@@ -28,7 +30,12 @@ I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh.
 
 ### 🚀 Project gallery
 
-Explore 17 projects with sample data and setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
+[Explore the live gallery ↗](https://mohitdevbd.github.io/mohitdevbd/) · 15 web projects and 2 interactive browser simulations. Each case study includes desktop and mobile screenshots and a walkthrough with sample data.
+
+| [LC Statement Dashboard](https://mohitdevbd.github.io/mohitdevbd/lc-statement-dashboard/case/) | [Sales Dashboard](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/case/) |
+| :--- | :--- |
+| [![LC workbook preview](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/lc-statement-dashboard.jpg)](https://mohitdevbd.github.io/mohitdevbd/lc-statement-dashboard/) | [![Sales analytics preview](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/sales-dashboard.jpg)](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/) |
+| [Check 36 LC entries ↗](https://mohitdevbd.github.io/mohitdevbd/lc-statement-dashboard/) | [Explore the sales report ↗](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/case/) |
 
 | Area | Source code |
 | :--- | :--- |
