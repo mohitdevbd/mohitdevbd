@@ -28,7 +28,7 @@ I’m a freelance web developer and digital marketer based in Dhaka, Bangladesh.
 
 ### 🚀 Project gallery
 
-Explore 10 projects with sample data and setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
+Explore 17 projects with sample data and setup instructions. Start with the **LC Statement Dashboard** to explore 36 sample transactions, or try **Rent Manager** to compare the owner and tenant views.
 
 | Area | Source code |
 | :--- | :--- |
@@ -36,6 +36,9 @@ Explore 10 projects with sample data and setup instructions. Start with the **LC
 | **Textiles & sales** | [TextileMate BD](https://github.com/mohitdevbd/textilemate) · [Sales Dashboard](https://github.com/mohitdevbd/sales-dashboard) |
 | **Property management** | [Rent Manager](https://github.com/mohitdevbd/rent-manager) · [Residence Manager](https://github.com/mohitdevbd/residence-manager) |
 | **Community & savings** | [Club Connect](https://github.com/mohitdevbd/club-connect) · [Family Fund](https://github.com/mohitdevbd/family-fund) · [Savings Club](https://github.com/mohitdevbd/savings-club) |
+| **Websites** | [Digital Marketing Portfolio](https://github.com/mohitdevbd/digital-marketing-portfolio) · [Roofing Services](https://github.com/mohitdevbd/roofing-services) · [Roofing Before & After](https://github.com/mohitdevbd/roofing-showcase) |
+| **Mobile & browser prototypes** | [Nutrition Planner](https://github.com/mohitdevbd/nutrition-planner) · [Report Bujhi](https://github.com/mohitdevbd/report-bujhi) · [Chrome Lock State](https://github.com/mohitdevbd/lock-state) |
+| **Developer tools** | [React Starter](https://github.com/mohitdevbd/react-vite-starter) |
 
 ### 🗂️ More portfolio work
 
