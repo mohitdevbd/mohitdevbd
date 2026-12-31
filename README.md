@@ -10,6 +10,18 @@ I build SaaS applications and automation tools for teams that manage orders, pay
 
 [**Browse 17 interactive projects and case studies ↗**](https://mohitdevbd.github.io/mohitdevbd/)
 
+### 🚀 Featured Vercel projects
+
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **LC Statement** | LC reporting | [Live site](https://lcstatement.vercel.app) · [GitHub](https://github.com/mohitdevbd/lcstatement) |
+| **ApexShield Home Services** | Home services lead generation | [Live site](https://apex-trades-leadgen.vercel.app) · [GitHub](https://github.com/mohitdevbd/apex-trades-leadgen) |
+| **VELORA Botanicals** | D2C storefront | [Live site](https://velora-d2c-store.vercel.app) · [GitHub](https://github.com/mohitdevbd/velora-d2c-store) |
+| **Lumina Aesthetics & Cosmetic Dental** | Clinic website | [Live site](https://lumina-medspa-dental.vercel.app) · [GitHub](https://github.com/mohitdevbd/lumina-medspa-dental) |
+| **VectraFlow AI** | B2B SaaS marketing | [Live site](https://vectra-ai-saas.vercel.app) · [GitHub](https://github.com/mohitdevbd/vectra-ai-saas) |
+| **ShipFix Studio** | AI workflow interface | [Live site](https://shipfix-ai-workflow.vercel.app) · [GitHub](https://github.com/mohitdevbd/shipfix-ai-workflow) |
+| **VertixHub** | Niche directory and job board | [Live site](https://vertix-niche-directory.vercel.app) · [GitHub](https://github.com/mohitdevbd/vertix-niche-directory) |
+
 ### 🧰 Tech stack
 
 | Area | Tools I use |
