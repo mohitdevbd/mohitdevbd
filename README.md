@@ -100,11 +100,11 @@ I build SaaS applications and automation tools for teams that manage orders, pay
 ### 📊 GitHub activity
 
 <p align="center">
-  <img width="47%" src="https://github-readme-stats.vercel.app/api?username=mohitdevbd&amp;show_icons=true&amp;hide_rank=true&amp;card_width=450&amp;custom_title=GitHub%20Stats&amp;bg_color=0C0D0C&amp;title_color=BBFF39&amp;text_color=F5F7F2&amp;icon_color=BBFF39&amp;border_color=45592A&amp;border_radius=12" alt="GitHub Stats for mohitdevbd" />
+  <img width="47%" src="https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/4bf10979bfd00542511b3b2f3c6fbaddad637c3e/assets/github-stats.svg" alt="GitHub Stats for mohitdevbd" />
   <img width="51.7%" src="https://streak-stats.demolab.com/?user=mohitdevbd&amp;background=0C0D0C&amp;border=45592A&amp;stroke=45592A&amp;ring=BBFF39&amp;fire=BBFF39&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=BBFF39&amp;sideLabels=BBFF39&amp;dates=C3CDB6&amp;border_radius=12" alt="GitHub Streak for mohitdevbd" />
 </p>
 <p align="center">
-  <img width="99%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohitdevbd&amp;layout=compact&amp;langs_count=6&amp;card_width=800&amp;custom_title=Top%20Languages&amp;bg_color=0C0D0C&amp;title_color=BBFF39&amp;text_color=F5F7F2&amp;icon_color=BBFF39&amp;border_color=45592A&amp;border_radius=12" alt="Top Languages by code size across public repositories" />
+  <img width="99%" src="https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/4bf10979bfd00542511b3b2f3c6fbaddad637c3e/assets/top-languages.svg" alt="Top Languages by code size across public repositories" />
 </p>
 
-<sub>Language percentages reflect code size in public repositories. [Explore my repositories](https://github.com/mohitdevbd?tab=repositories) ↗</sub>
+<sub>Stats and primary languages are a snapshot of public repositories. [Explore my repositories](https://github.com/mohitdevbd?tab=repositories) ↗</sub>
